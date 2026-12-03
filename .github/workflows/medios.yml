@@ -1,7 +1,7 @@
 name: Medios oficiales Disco Tricolor 593
 on:
   push:
-    paths: [media_scheduler.py, media.json, .github/workflows/medios.yml]
+    paths: [media_scheduler.py, test_media_scheduler.py, media.json, .github/workflows/medios.yml]
   workflow_dispatch:
     inputs:
       apply:
@@ -27,6 +27,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m py_compile media_scheduler.py
+      - run: python3 -m unittest -v test_media_scheduler
       - name: Validar IDs y límites horarios
         run: |
           python3 - <<'PY'
