@@ -1,0 +1,74 @@
+{
+  "universeId": "10778390648",
+  "placeId": "92083987243654",
+  "collections": {
+    "normal": {
+      "icon": {
+        "assetId": "85476891136577",
+        "approved": true
+      },
+      "thumbnails": [
+        {
+          "assetId": "107223799000769",
+          "approved": true,
+          "altText": "Pista, tarima y balcones de la discoteca actual."
+        },
+        {
+          "assetId": "91449803962491",
+          "approved": true,
+          "altText": "Salón Social ampliado con cascada y mobiliario premium."
+        },
+        {
+          "assetId": "114924819644878",
+          "approved": true,
+          "altText": "Videojuegos tridimensionales de las dos plantas."
+        },
+        {
+          "assetId": "73654158605248",
+          "approved": true,
+          "altText": "Fachada real, estacionamientos y entrada principal."
+        }
+      ],
+      "homepageThumbnailIds": [
+        "3831cf89-a4dd-4548-8228-b752effdf9cd",
+        "c2ab4e8c-c99d-4c47-9617-ca09e2602d92",
+        "c08cbaec-0920-444c-a0f2-b83f503b5190",
+        "0df33854-cde3-40d6-a679-df8015941137"
+      ]
+    },
+    "christmas": {
+      "icon": {
+        "assetId": "113288236404268",
+        "approved": true
+      },
+      "thumbnails": [
+        {
+          "assetId": "134031735827383",
+          "approved": true,
+          "altText": "Navidad 2026: Pista, tarima y balcones de la discoteca actual."
+        },
+        {
+          "assetId": "139694646977366",
+          "approved": true,
+          "altText": "Navidad 2026: Salón Social ampliado con cascada y mobiliario premium."
+        },
+        {
+          "assetId": "106168118099170",
+          "approved": true,
+          "altText": "Navidad 2026: Videojuegos tridimensionales de las dos plantas."
+        },
+        {
+          "assetId": "123600238774691",
+          "approved": true,
+          "altText": "Navidad 2026: Fachada real, estacionamientos y entrada principal."
+        }
+      ],
+      "homepageThumbnailIds": [
+        "23f43fea-b9cf-4bda-a4a4-8109f459cbc7",
+        "c5bf5e1f-85a6-474e-a7b6-569f0638d4f9",
+        "97dbf8c0-8b42-4fee-9cc8-db3c3fc2e7ef",
+        "b2fe355f-0703-4ed3-9758-f693d1b3575c"
+      ]
+    }
+  }
+}
