@@ -1,0 +1,60 @@
+name: Medios oficiales Disco Tricolor 593
+on:
+  push:
+    paths: [media_scheduler.py, media.json, .github/workflows/medios.yml]
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: Aplicar imágenes correspondientes a la fecha actual
+        type: boolean
+        default: false
+  schedule:
+    - cron: '47 4 7 12 *'
+    - cron: '13,43 5 7 12 *'
+    - cron: '47 4 1 1 *'
+    - cron: '13,43 5 1 1 *'
+permissions:
+  contents: read
+concurrency:
+  group: disco-tricolor-593-public-media
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m py_compile media_scheduler.py
+      - name: Validar IDs y límites horarios
+        run: |
+          python3 - <<'PY'
+          import datetime as d, json
+          from media_scheduler import START, END, collection_at, validate
+          validate(json.load(open('media.json')))
+          assert collection_at(START-d.timedelta(microseconds=1))=='normal'
+          assert collection_at(START)=='christmas'
+          assert collection_at(END-d.timedelta(microseconds=1))=='christmas'
+          assert collection_at(END)=='normal'
+          print('IDs oficiales y cuatro límites horarios validados')
+          PY
+  reconcile:
+    if: github.event_name != 'push'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verificar o aplicar imágenes originales
+        env:
+          ROBLOX_OPEN_CLOUD_KEY: ${{ secrets.ROBLOX_OPEN_CLOUD_KEY }}
+          APPLY: ${{ github.event_name == 'schedule' || inputs.apply }}
+        run: |
+          if [ "$APPLY" = "true" ]; then
+            python3 media_scheduler.py --apply --warmup
+          else
+            python3 media_scheduler.py
+          fi
