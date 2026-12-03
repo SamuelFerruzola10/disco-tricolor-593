@@ -68,7 +68,7 @@ def reconcile(api,m,now,apply=False):
     changes=[]
     if before.get('icon')!=icon: changes.append('icon')
     if before.get('previews')!=previews: changes.append('previews')
-    if not config or set(map(str,config.get('homepageThumbnailIds',[])))!=set(ids): changes.append('homepage')
+    if not config or {str(x['homepageThumbnailId']) for x in config.get('thumbnails',[])}!=set(ids): changes.append('homepage')
     for c in m['collections'].values():
         for image in [c['icon']]+c['thumbnails']: api.request('GET','/assets/v1/assets/'+image['assetId'])
     if apply:
@@ -86,7 +86,7 @@ def reconcile(api,m,now,apply=False):
         assert after.get('previews')==previews,'Detail thumbnails read-back differs'
         current=active.get('personalizedConfigs',[])
         assert len(current)==1,'Homepage configuration missing'
-        assert set(map(str,current[0].get('homepageThumbnailIds',[])))==set(ids),'Homepage read-back differs'
+        assert {str(x['homepageThumbnailId']) for x in current[0].get('thumbnails',[])}==set(ids),'Homepage read-back differs'
     report={'timestampUTC':now.isoformat(),'universeId':UNIVERSE,'placeId':PLACE,'collection':name,'mode':'applied-and-read-back' if apply else 'read-only-verified','changes':changes}
     pathlib.Path('media-report.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
     print(json.dumps(report,indent=2))
