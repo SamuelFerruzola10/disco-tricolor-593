@@ -46,7 +46,8 @@ class Roblox:
                     return json.loads(raw) if raw else {}
             except urllib.error.HTTPError as e:
                 if e.code not in (408,429,500,502,503,504) or attempt==5:
-                    raise RuntimeError(f'Roblox HTTP {e.code}: {method} {path}') from None
+                    detail=e.read(4096).decode('utf-8','replace').replace(self.key,'[REDACTED]')
+                    raise RuntimeError(f'Roblox HTTP {e.code}: {method} {path}: {detail}') from None
                 print(f'Transient HTTP {e.code}, retry {attempt+1}/5',flush=True)
                 time.sleep(min(60,3*2**attempt))
             except urllib.error.URLError:
