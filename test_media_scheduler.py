@@ -12,8 +12,8 @@ from media_scheduler import collection_at, validate, reconcile, START, END, UTC
 def fixture():
     def image(i): return {'assetId':str(i),'approved':True,'altText':'Actual venue'}
     return {'universeId':'10778390648','placeId':'92083987243654','collections':{
-        'normal':{'icon':image(1),'thumbnails':[image(i) for i in range(2,6)],'homepageThumbnailIds':[str(uuid.UUID(int=i)) for i in range(20,24)]},
-        'christmas':{'icon':image(6),'thumbnails':[image(i) for i in range(7,11)],'homepageThumbnailIds':[str(uuid.UUID(int=i)) for i in range(24,28)]}}}
+        'normal':{'icon':image(1),'thumbnails':[image(i) for i in range(2,10)],'homepageThumbnailIds':[str(uuid.UUID(int=i)) for i in range(20,25)]},
+        'christmas':{'icon':image(10),'thumbnails':[image(i) for i in range(11,19)],'homepageThumbnailIds':[str(uuid.UUID(int=i)) for i in range(25,30)]}}}
 
 class ScheduleTests(unittest.TestCase):
     def test_ecuador_midnight_exact_boundaries(self):

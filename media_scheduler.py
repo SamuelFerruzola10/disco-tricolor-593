@@ -2,7 +2,7 @@
 import argparse, datetime as dt, json, os, pathlib, time, urllib.error, urllib.request, uuid
 UTC=dt.timezone.utc
 START=dt.datetime(2026,12,7,5,tzinfo=UTC)
-END=dt.datetime(2027,1,1,5,tzinfo=UTC)
+END=dt.datetime(2027,1,3,5,tzinfo=UTC)
 UNIVERSE='10778390648'
 PLACE='92083987243654'
 API='https://apis.roblox.com'
@@ -13,15 +13,15 @@ def validate(m):
     assets=[]
     for name in ('normal','christmas'):
         c=m['collections'][name]
-        assert len(c['thumbnails'])==4,'Four thumbnails required'
+        assert len(c['thumbnails'])==8,'Eight detail thumbnails required'
         for image in [c['icon']]+c['thumbnails']:
             assert isinstance(image['assetId'],str) and image['assetId'].isdigit(),'Missing official ID'
             assert image.get('approved') is True,'Unapproved image'
             assets.append(image['assetId'])
         ids=c['homepageThumbnailIds']
-        assert len(ids)==4 and len(set(ids))==4,'Four homepage IDs required'
+        assert 2<=len(ids)<=5 and len(set(ids))==len(ids),'Two to five distinct homepage IDs required'
         assert all(isinstance(x,str) and str(uuid.UUID(x))==x for x in ids),'Invalid homepage UUID'
-    assert len(set(assets))==10,'Ten distinct assets required'
+    assert len(set(assets))==18,'Eighteen distinct assets required'
 class Roblox:
     def __init__(self,key):
         if not key: raise ValueError('Configure secret ROBLOX_OPEN_CLOUD_KEY')

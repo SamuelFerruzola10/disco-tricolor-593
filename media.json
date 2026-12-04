@@ -4,70 +4,112 @@
   "collections": {
     "normal": {
       "icon": {
-        "assetId": "85476891136577",
+        "assetId": "76904448942581",
         "approved": true
       },
       "thumbnails": [
         {
-          "assetId": "107223799000769",
+          "assetId": "97129264643782",
           "approved": true,
-          "altText": "Pista, tarima y balcones de la discoteca actual."
+          "altText": "Fiesta en la pista principal de Disco Tricolor 593."
         },
         {
-          "assetId": "91449803962491",
+          "assetId": "77131608552420",
           "approved": true,
-          "altText": "Salón Social ampliado con cascada y mobiliario premium."
+          "altText": "DJ y espectáculo de luces en el escenario actual."
         },
         {
-          "assetId": "114924819644878",
+          "assetId": "123852927091194",
           "approved": true,
-          "altText": "Videojuegos tridimensionales de las dos plantas."
+          "altText": "Amigos bailando con iluminación neón."
         },
         {
-          "assetId": "73654158605248",
+          "assetId": "104749160631788",
           "approved": true,
-          "altText": "Fachada real, estacionamientos y entrada principal."
+          "altText": "Lluvia decorativa de billetes y confeti."
+        },
+        {
+          "assetId": "128185095115505",
+          "approved": true,
+          "altText": "Entrada real de la discoteca iluminada de noche."
+        },
+        {
+          "assetId": "118825932790543",
+          "approved": true,
+          "altText": "Amigos conversando en el Salón Social."
+        },
+        {
+          "assetId": "117802439761831",
+          "approved": true,
+          "altText": "Lounge VIP con avatares elegantes."
+        },
+        {
+          "assetId": "116983228393498",
+          "approved": true,
+          "altText": "Gran espectáculo de reflectores y láseres."
         }
       ],
       "homepageThumbnailIds": [
-        "3831cf89-a4dd-4548-8228-b752effdf9cd",
-        "c2ab4e8c-c99d-4c47-9617-ca09e2602d92",
-        "c08cbaec-0920-444c-a0f2-b83f503b5190",
-        "0df33854-cde3-40d6-a679-df8015941137"
+        "9967c404-3e7a-4aa5-97ff-357004732270",
+        "011c1d12-3682-4aab-be00-cfeeebe28144",
+        "ee67926a-94fb-4eb3-af06-75e35fdd44c4",
+        "3d86b82c-d3b2-44bd-a621-dc495e272c3b",
+        "06f2854f-cee0-4f87-9be0-1b551f67fa33"
       ]
     },
     "christmas": {
       "icon": {
-        "assetId": "113288236404268",
+        "assetId": "97253715851076",
         "approved": true
       },
       "thumbnails": [
         {
-          "assetId": "134031735827383",
+          "assetId": "72416259196751",
           "approved": true,
-          "altText": "Navidad 2026: Pista, tarima y balcones de la discoteca actual."
+          "altText": "Fiesta navideña en la pista real."
         },
         {
-          "assetId": "139694646977366",
+          "assetId": "120035182188731",
           "approved": true,
-          "altText": "Navidad 2026: Salón Social ampliado con cascada y mobiliario premium."
+          "altText": "DJ navideña en la cabina actual."
         },
         {
-          "assetId": "106168118099170",
+          "assetId": "124065858549785",
           "approved": true,
-          "altText": "Navidad 2026: Videojuegos tridimensionales de las dos plantas."
+          "altText": "Amigos junto al árbol y la cascada del Salón Social."
         },
         {
-          "assetId": "123600238774691",
+          "assetId": "95799209823566",
           "approved": true,
-          "altText": "Navidad 2026: Fachada real, estacionamientos y entrada principal."
+          "altText": "Celebración con nieve decorativa y regalos."
+        },
+        {
+          "assetId": "70769302109106",
+          "approved": true,
+          "altText": "Fachada real decorada para Navidad."
+        },
+        {
+          "assetId": "120601780782319",
+          "approved": true,
+          "altText": "Amigos con atuendos navideños en el salón."
+        },
+        {
+          "assetId": "123595178428165",
+          "approved": true,
+          "altText": "Celebración de Navidad Tricolor 593 2026."
+        },
+        {
+          "assetId": "115217335597892",
+          "approved": true,
+          "altText": "Espectáculo navideño de luces y láseres."
         }
       ],
       "homepageThumbnailIds": [
-        "23f43fea-b9cf-4bda-a4a4-8109f459cbc7",
-        "c5bf5e1f-85a6-474e-a7b6-569f0638d4f9",
-        "97dbf8c0-8b42-4fee-9cc8-db3c3fc2e7ef",
-        "b2fe355f-0703-4ed3-9758-f693d1b3575c"
+        "9c5ef127-6509-40a8-b1d5-a40dabdf54a9",
+        "f251c066-e8e9-4834-877f-544b6b2403dd",
+        "05533f2a-a021-4b31-a4f0-932bd21325c2",
+        "c9be361c-cc5d-49a2-9a25-5fb71da78786",
+        "6231fcf7-ef38-4293-add4-e3121e819851"
       ]
     }
   }
